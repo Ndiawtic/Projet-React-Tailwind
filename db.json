@@ -1,0 +1,22 @@
+{
+  "skills": [
+    {
+      "id": "1",
+      "name": "React",
+      "level": 85,
+      "category": "Frontend",
+      "description": "Développement d'interfaces utilisateur avec React",
+      "yearsOfExperience": 3,
+      "imageUrl": "https://www.atmail.com/wp-content/uploads/2018/01/React_logo_wordmark.png"
+    },
+    {
+      "id": "2",
+      "name": "Node.js",
+      "level": 75,
+      "category": "Backend",
+      "description": "Développement côté serveur avec Node.js",
+      "yearsOfExperience": 2,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/1200px-Node.js_logo.svg.png"
+    }
+  ]
+}
